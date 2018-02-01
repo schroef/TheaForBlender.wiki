@@ -1,3 +1,5 @@
+# TheaForBlender wiki
+
 You will find here user's manual for the TheaForBlender plugin.
 
 For code documentation please visit page: <b>[Github Page](https://grakoczy.github.io/TheaForBlender/)</b>
